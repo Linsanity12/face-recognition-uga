@@ -1,0 +1,14 @@
+# dataset written by lfw_organize.py (large; regenerate it locally)
+lfw_full_dataset/
+
+# outputs of a local run (published results live in results/)
+test_pairs_database.csv
+verification_results_*.csv
+skipped_pairs_*.csv
+results/detailed/
+results/all_failed_pairs.csv
+results/distances_*.csv
+
+__pycache__/
+.venv/
+.DS_Store
